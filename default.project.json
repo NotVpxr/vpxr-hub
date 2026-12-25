@@ -1,0 +1,28 @@
+{
+  "name": "VpxrHub",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": { "VpxrHubShared": { "$path": "src/shared" } },
+    "ServerScriptService": { "VpxrHubServer": { "$path": "src/server" } },
+    "StarterPlayer": {
+      "StarterPlayerScripts": { "VpxrHubClient": { "$path": "src/client" } }
+    },
+    "Workspace": {
+      "$properties": { "FallenPartsDestroyHeight": -200 },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Size": [400, 4, 400], "CFrame": { "CFrame": { "position": [0, -2, 0], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } }, "Anchored": true,
+          "Color": [0.28, 0.29, 0.31], "Material": "Concrete", "TopSurface": "Smooth", "BottomSurface": "Smooth"
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Size": [12, 1, 12], "CFrame": { "CFrame": { "position": [0, 0.5, 60], "orientation": [[1, 0, 0], [0, 1, 0], [0, 0, 1]] } }, "Anchored": true, "Neutral": true, "Duration": 0,
+          "Color": [0.16, 0.17, 0.18], "Material": "SmoothPlastic", "TopSurface": "Smooth"
+        }
+      }
+    }
+  }
+}
