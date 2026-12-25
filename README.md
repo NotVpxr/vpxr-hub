@@ -8,6 +8,15 @@ Open `VpxrHub.rbxl` in Roblox Studio and press Play. The menu opens on join, and
 
 ## Install in your game
 
+### Easiest: two pastes
+
+1. In `ServerScriptService`, add a **Script** and paste in all of [paste/1_Server.lua](paste/1_Server.lua).
+2. In `StarterPlayer > StarterPlayerScripts`, add a **LocalScript** and paste in all of [paste/2_Client.lua](paste/2_Client.lua).
+
+Both are needed. Don't combine this with the other install methods. Your own weapon scripts can reach the hub through `_G.VpxrHub.WeaponService` (server) and `_G.VpxrHub.WeaponController` (client). `Config` and `GameAdapter` are near the top of both files; make the same change in both.
+
+These files are generated from `src` by `python tools/bundle.py`.
+
 ### Quick install (Command Bar)
 
 1. Open your game in Studio and turn on **Allow HTTP Requests** in its Security settings. You can turn it off again afterwards.
